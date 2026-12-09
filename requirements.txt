@@ -1,0 +1,20 @@
+# Collecte
+praw
+requests
+kaggle
+
+# Données
+pandas
+numpy
+
+# NLP et modélisation
+scikit-learn
+nltk
+transformers
+
+# Visualisation
+matplotlib
+seaborn
+
+# Dashboard
+streamlit

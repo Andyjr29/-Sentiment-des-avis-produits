@@ -1,0 +1,17 @@
+# Données et modèles (volumineux, non versionnés)
+data/raw/*
+data/processed/*
+models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Secrets
+.env
+*.key
+kaggle.json
+
+# Fichiers temporaires Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
