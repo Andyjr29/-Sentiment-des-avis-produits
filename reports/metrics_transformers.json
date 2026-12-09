@@ -1,0 +1,24 @@
+{
+  "configuration": {
+    "modele": "roberta-base",
+    "max_length": 256,
+    "n_train": 150000,
+    "epoques": 2,
+    "epoque_retenue": 2,
+    "taille_lot": 32,
+    "taux_apprentissage": 2e-05,
+    "graine": 42
+  },
+  "ternaire": {
+    "accuracy_validation": 0.9145548486872166,
+    "baseline_validation": 0.7626972689887878,
+    "accuracy_test": 0.9112756791398156,
+    "f1_macro_test": 0.7611327824992085,
+    "baseline_test": 0.7687542279346317
+  },
+  "binaire_derive": {
+    "accuracy_test": 0.9744413246663334,
+    "f1_macro_test": 0.9544271036403709,
+    "baseline_test": 0.8304934805184815
+  }
+}
