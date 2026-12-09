@@ -1,0 +1,17 @@
+vecteur,classifieur,C,poids_classes,accuracy_val,f1_macro_val,duree_s
+uni+bigrammes,LogisticRegression,1.0,aucune,0.8736248286527715,0.6641725582726342,248.3
+uni+bigrammes,LinearSVC,0.5,aucune,0.8729394397384977,0.6565575952919004,24.0
+uni+bigrammes,LogisticRegression,10.0,aucune,0.8719552915538997,0.6748472279358874,205.2
+uni+bigrammes,LinearSVC,0.1,aucune,0.871797124881375,0.6373825123912128,16.2
+uni+bigrammes,LinearSVC,0.5,balanced,0.8690555692242803,0.6888620466543576,40.3
+uni+bigrammes,LinearSVC,0.1,balanced,0.8677550876946328,0.6926205109063944,20.3
+unigrammes,LogisticRegression,1.0,aucune,0.8557168465080314,0.6348823805168132,39.1
+unigrammes,LinearSVC,0.1,aucune,0.8542406242311342,0.5997518896147931,34.6
+unigrammes,LinearSVC,0.5,aucune,0.8541527538575094,0.616632964851544,57.8
+uni+bigrammes,LogisticRegression,10.0,balanced,0.8536431056904854,0.681361796849821,350.2
+unigrammes,LogisticRegression,10.0,aucune,0.849724087026818,0.6348729578986307,89.7
+unigrammes,LinearSVC,0.1,balanced,0.8382306421566904,0.6616098413896955,37.5
+uni+bigrammes,LogisticRegression,1.0,balanced,0.834821271660047,0.6811801724731418,281.7
+unigrammes,LinearSVC,0.5,balanced,0.8311307159678043,0.6524234109764552,65.9
+unigrammes,LogisticRegression,1.0,balanced,0.7751748620435134,0.629736973198125,88.0
+unigrammes,LogisticRegression,10.0,balanced,0.7743313064567151,0.6188349720843092,123.3

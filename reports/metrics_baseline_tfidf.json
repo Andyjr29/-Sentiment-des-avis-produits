@@ -1,0 +1,20 @@
+{
+  "configuration_retenue": {
+    "vecteur": "uni+bigrammes",
+    "classifieur": "LogisticRegression",
+    "C": 1.0,
+    "poids_classes": "aucune"
+  },
+  "ternaire": {
+    "accuracy_validation": 0.8736248286527715,
+    "baseline_validation": 0.7626972689887878,
+    "accuracy_test": 0.8779150496671058,
+    "f1_macro_test": 0.6570952494718777,
+    "baseline_test": 0.7687542279346317
+  },
+  "binaire": {
+    "accuracy_test": 0.938324550944267,
+    "f1_macro_test": 0.8823455399591879,
+    "baseline_test": 0.8304934805184815
+  }
+}
