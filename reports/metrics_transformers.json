@@ -10,15 +10,15 @@
     "graine": 42
   },
   "ternaire": {
-    "accuracy_validation": 0.9145548486872166,
+    "accuracy_validation": 0.916400126533338,
     "baseline_validation": 0.7626972689887878,
-    "accuracy_test": 0.9112756791398156,
-    "f1_macro_test": 0.7611327824992085,
+    "accuracy_test": 0.9151386762559192,
+    "f1_macro_test": 0.7679253776704466,
     "baseline_test": 0.7687542279346317
   },
   "binaire_derive": {
-    "accuracy_test": 0.9744413246663334,
-    "f1_macro_test": 0.9544271036403709,
+    "accuracy_test": 0.9750951959690757,
+    "f1_macro_test": 0.9554429842917278,
     "baseline_test": 0.8304934805184815
   }
 }
