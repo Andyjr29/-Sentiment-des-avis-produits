@@ -1,0 +1,282 @@
+{
+  "version_scikit_learn": "1.6.1",
+  "parametres": {
+    "min_df": 20,
+    "max_df": 0.4,
+    "max_features": 30000,
+    "grille_k": [
+      5,
+      8,
+      10,
+      12,
+      15
+    ],
+    "min_avis_produit": 10
+  },
+  "classes": {
+    "négatif": {
+      "k": 8,
+      "coherence_npmi": [
+        {
+          "k": 5,
+          "coherence_npmi": 0.22600834518671037,
+          "duree_s": 1.8
+        },
+        {
+          "k": 8,
+          "coherence_npmi": 0.24309230223298073,
+          "duree_s": 3.2
+        },
+        {
+          "k": 10,
+          "coherence_npmi": 0.22622418861629234,
+          "duree_s": 6.4
+        },
+        {
+          "k": 12,
+          "coherence_npmi": 0.2266922283589978,
+          "duree_s": 6.5
+        },
+        {
+          "k": 15,
+          "coherence_npmi": 0.2277854261395556,
+          "duree_s": 5.1
+        }
+      ],
+      "topics": [
+        {
+          "topic": 0,
+          "etiquette": "like, taste, flavor, good, really",
+          "termes": "like, taste, flavor, good, really, chocolate, tastes, taste like, tried, tasted",
+          "part_classe_pct": 20.9
+        },
+        {
+          "topic": 1,
+          "etiquette": "coffee, cup, cups, weak, roast",
+          "termes": "coffee, cup, cups, weak, roast, keurig, cup coffee, pods, bitter, grounds",
+          "part_classe_pct": 10.22
+        },
+        {
+          "topic": 2,
+          "etiquette": "amazon, box, order, product, ordered",
+          "termes": "amazon, box, order, product, ordered, received, price, item, one, shipping",
+          "part_classe_pct": 24.42
+        },
+        {
+          "topic": 3,
+          "etiquette": "food, cat, eat, cats, cat food",
+          "termes": "food, cat, eat, cats, cat food, one, dry, even, dog food, chicken",
+          "part_classe_pct": 8.11
+        },
+        {
+          "topic": 4,
+          "etiquette": "tea, green, green tea, teas, bags",
+          "termes": "tea, green, green tea, teas, bags, tea bags, flavor, stash, tea not, chai",
+          "part_classe_pct": 6.17
+        },
+        {
+          "topic": 5,
+          "etiquette": "product, sugar, ingredients, free, corn",
+          "termes": "product, sugar, ingredients, free, corn, no, syrup, ingredient, gluten, natural",
+          "part_classe_pct": 16.96
+        },
+        {
+          "topic": 6,
+          "etiquette": "money, waste, waste money, don waste, don",
+          "termes": "money, waste, waste money, don waste, don, save, save money, buy, worth, not worth",
+          "part_classe_pct": 5.12
+        },
+        {
+          "topic": 7,
+          "etiquette": "dog, treats, dogs, china, made",
+          "termes": "dog, treats, dogs, china, made, made china, treat, chicken, toy, chew",
+          "part_classe_pct": 8.1
+        }
+      ]
+    },
+    "neutre": {
+      "k": 8,
+      "coherence_npmi": [
+        {
+          "k": 5,
+          "coherence_npmi": 0.18580553084611892,
+          "duree_s": 1.7
+        },
+        {
+          "k": 8,
+          "coherence_npmi": 0.2272283537313342,
+          "duree_s": 2.1
+        },
+        {
+          "k": 10,
+          "coherence_npmi": 0.22483088599724904,
+          "duree_s": 2.9
+        },
+        {
+          "k": 12,
+          "coherence_npmi": 0.212336343320742,
+          "duree_s": 5.6
+        },
+        {
+          "k": 15,
+          "coherence_npmi": 0.2024695519944308,
+          "duree_s": 7.1
+        }
+      ],
+      "topics": [
+        {
+          "topic": 0,
+          "etiquette": "flavor, taste, like, good, really",
+          "termes": "flavor, taste, like, good, really, chips, much, would, little, ok",
+          "part_classe_pct": 15.4
+        },
+        {
+          "topic": 1,
+          "etiquette": "coffee, cup, strong, roast, cups",
+          "termes": "coffee, cup, strong, roast, cups, bold, cup coffee, blend, dark, starbucks",
+          "part_classe_pct": 13.66
+        },
+        {
+          "topic": 2,
+          "etiquette": "dog, dogs, treats, treat, toy",
+          "termes": "dog, dogs, treats, treat, toy, chew, ball, loves, get, small",
+          "part_classe_pct": 6.7
+        },
+        {
+          "topic": 3,
+          "etiquette": "tea, green, green tea, teas, tea not",
+          "termes": "tea, green, green tea, teas, tea not, stash, bags, tea bags, flavor, black",
+          "part_classe_pct": 7.46
+        },
+        {
+          "topic": 4,
+          "etiquette": "product, price, box, amazon, good",
+          "termes": "product, price, box, amazon, good, time, order, store, ordered, shipping",
+          "part_classe_pct": 24.08
+        },
+        {
+          "topic": 5,
+          "etiquette": "water, sugar, drink, sweet, use",
+          "termes": "water, sugar, drink, sweet, use, no, juice, tastes, taste, bottle",
+          "part_classe_pct": 17.09
+        },
+        {
+          "topic": 6,
+          "etiquette": "food, cat, cats, eat, cat food",
+          "termes": "food, cat, cats, eat, cat food, chicken, cans, canned, like, ingredients",
+          "part_classe_pct": 6.89
+        },
+        {
+          "topic": 7,
+          "etiquette": "chocolate, bars, bar, cookies, peanut",
+          "termes": "chocolate, bars, bar, cookies, peanut, butter, peanut butter, cookie, dark chocolate, sweet",
+          "part_classe_pct": 8.72
+        }
+      ]
+    },
+    "positif": {
+      "k": 12,
+      "coherence_npmi": [
+        {
+          "k": 5,
+          "coherence_npmi": 0.19754239469766616,
+          "duree_s": 1.6
+        },
+        {
+          "k": 8,
+          "coherence_npmi": 0.20129785127937794,
+          "duree_s": 3.2
+        },
+        {
+          "k": 10,
+          "coherence_npmi": 0.2039426289498806,
+          "duree_s": 3.8
+        },
+        {
+          "k": 12,
+          "coherence_npmi": 0.21720334031722613,
+          "duree_s": 12.3
+        },
+        {
+          "k": 15,
+          "coherence_npmi": 0.21197237163463056,
+          "duree_s": 13.7
+        }
+      ],
+      "topics": [
+        {
+          "topic": 0,
+          "etiquette": "not, like, one, use, don",
+          "termes": "not, like, one, use, don, make, water, little, get, much",
+          "part_classe_pct": 14.57
+        },
+        {
+          "topic": 1,
+          "etiquette": "coffee, cup, strong, cup coffee, cups",
+          "termes": "coffee, cup, strong, cup coffee, cups, bold, flavor, keurig, roast, smooth",
+          "part_classe_pct": 9.62
+        },
+        {
+          "topic": 2,
+          "etiquette": "dog, treats, dogs, loves, treat",
+          "termes": "dog, treats, dogs, loves, treat, dog loves, dogs love, love, training, dog food",
+          "part_classe_pct": 6.32
+        },
+        {
+          "topic": 3,
+          "etiquette": "tea, green, green tea, teas, drink",
+          "termes": "tea, green, green tea, teas, drink, flavor, iced, black, stash, bags",
+          "part_classe_pct": 7.73
+        },
+        {
+          "topic": 4,
+          "etiquette": "amazon, find, store, price, stores",
+          "termes": "amazon, find, store, price, stores, local, grocery, buy, order, grocery store",
+          "part_classe_pct": 12.11
+        },
+        {
+          "topic": 5,
+          "etiquette": "great, product, great product, price, great price",
+          "termes": "great, product, great product, price, great price, product great, tastes great, taste great, use, great taste",
+          "part_classe_pct": 9.32
+        },
+        {
+          "topic": 6,
+          "etiquette": "chips, snack, love, flavor, salt",
+          "termes": "chips, snack, love, flavor, salt, sweet, healthy, bag, taste, potato",
+          "part_classe_pct": 9.02
+        },
+        {
+          "topic": 7,
+          "etiquette": "free, gluten, gluten free, cookies, best",
+          "termes": "free, gluten, gluten free, cookies, best, bread, wheat, mix, sugar free, pasta",
+          "part_classe_pct": 3.63
+        },
+        {
+          "topic": 8,
+          "etiquette": "food, cat, cats, cat food, eat",
+          "termes": "food, cat, cats, cat food, eat, dry, foods, dog food, old, canned",
+          "part_classe_pct": 7.4
+        },
+        {
+          "topic": 9,
+          "etiquette": "good, really, really good, taste, price",
+          "termes": "good, really, really good, taste, price, taste good, good price, pretty, tastes, pretty good",
+          "part_classe_pct": 9.24
+        },
+        {
+          "topic": 10,
+          "etiquette": "recommend, highly, highly recommend, would, would recommend",
+          "termes": "recommend, highly, highly recommend, would, would recommend, anyone, recommend product, would highly, recommend anyone, product",
+          "part_classe_pct": 4.72
+        },
+        {
+          "topic": 11,
+          "etiquette": "chocolate, butter, peanut, peanut butter, dark",
+          "termes": "chocolate, butter, peanut, peanut butter, dark, bars, bar, dark chocolate, cookies, milk",
+          "part_classe_pct": 6.32
+        }
+      ]
+    }
+  }
+}
