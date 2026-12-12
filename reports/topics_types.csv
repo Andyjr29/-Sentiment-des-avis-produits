@@ -1,0 +1,39 @@
+classe,topic,etiquette,part_classe_pct,type_topic,termes_categorie,dispersion
+négatif,9,"order, amazon, ordered, received, box",11.64,aspect,0,2.39
+négatif,11,"flavor, flavors, no, flavor not, no flavor",9.08,aspect,0,1.86
+négatif,2,"coffee, cup, cups, roast, weak",8.51,catégorie,4,5.3
+négatif,1,"taste, taste like, good, not taste, taste good",7.48,aspect,0,1.53
+négatif,0,"don't, bad, know, got, could",7.43,aspect,0,2.27
+négatif,6,"sugar, product, ingredients, corn, syrup",7.0,aspect,0,2.26
+négatif,7,"price, store, grocery, local, grocery store",6.89,aspect,0,1.82
+négatif,12,"food, cat, eat, cats, cat food",6.8,catégorie,3,4.15
+négatif,4,"dog, treats, dogs, china, made",6.69,catégorie,3,5.36
+négatif,14,"like, tastes, tastes like, tasted, not like",6.4,aspect,0,1.42
+négatif,13,"buy, not buy, never, never buy, buy product",6.14,aspect,0,1.17
+négatif,3,"tea, green, green tea, teas, bags",5.22,catégorie,4,5.59
+négatif,8,"chocolate, cookies, bars, bar, hot",4.61,catégorie,4,3.97
+négatif,5,"money, waste, waste money, don't waste, don't",3.71,aspect,0,1.19
+négatif,10,"free, gluten, gluten free, wheat, flour",2.4,catégorie,4,3.15
+neutre,1,"coffee, cup, roast, strong, cups",13.11,catégorie,4,5.71
+neutre,4,"product, box, amazon, price, order",12.85,aspect,0,2.58
+neutre,10,"dog, food, dogs, treats, cat",11.01,catégorie,4,6.29
+neutre,9,"flavor, flavors, flavor not, little, gum",8.35,aspect,0,2.03
+neutre,8,"sugar, cereal, bars, snack, sweet",7.56,catégorie,2,3.64
+neutre,3,"tea, green, green tea, teas, bags",6.57,catégorie,4,5.4
+neutre,7,"good, not good, good not, taste good, pretty",6.34,aspect,0,1.63
+neutre,13,"ok, great, not great, ok not, buy",5.79,aspect,0,1.45
+neutre,2,"drink, water, juice, energy, soda",5.7,catégorie,4,5.07
+neutre,6,"sauce, hot, spicy, noodles, cheese",5.34,aspect,0,5.02
+neutre,14,"hair, use, shampoo, conditioner, product",5.18,aspect,0,4.71
+neutre,0,"like, taste, don't, bad, taste like",3.92,aspect,0,1.58
+neutre,11,"chocolate, dark, dark chocolate, bar, cocoa",3.43,catégorie,3,3.9
+neutre,5,"cookies, cookie, chips, soft, chewy",2.94,catégorie,3,5.37
+neutre,12,"butter, peanut, peanut butter, peanuts, oreo",1.91,catégorie,3,4.13
+positif,7,"use, water, sauce, add, oil",17.73,aspect,1,9.42
+positif,0,"like, good, taste, not, chocolate",17.39,aspect,1,9.47
+positif,4,"food, dog, dogs, loves, treats",14.99,catégorie,3,16.5
+positif,5,"great, product, great product, price, recommend",13.72,aspect,0,2.67
+positif,3,"amazon, find, store, price, stores",12.87,aspect,0,4.13
+positif,1,"coffee, cup, strong, cup coffee, flavor",11.07,catégorie,3,17.34
+positif,2,"tea, green, green tea, teas, drink",8.61,catégorie,5,17.84
+positif,6,"free, gluten, gluten free, bread, mix",3.62,catégorie,3,9.78

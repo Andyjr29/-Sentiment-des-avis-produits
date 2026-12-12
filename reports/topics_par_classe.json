@@ -1,5 +1,6 @@
 {
   "version": 2,
+  "passe": 2,
   "version_scikit_learn": "1.6.1",
   "parametres": {
     "min_df": 20,
@@ -14,7 +15,21 @@
     ],
     "max_iter_nmf": 500,
     "token_pattern": "[a-z][a-z']+",
-    "mots_vides_domaine": [],
+    "mots_vides_domaine": [
+      "also",
+      "even",
+      "first",
+      "get",
+      "make",
+      "much",
+      "one",
+      "really",
+      "time",
+      "tried",
+      "try",
+      "well",
+      "would"
+    ],
     "min_avis_produit": 10,
     "min_avis_classe_produit": 3,
     "min_avis_topic_produit": 2
@@ -23,302 +38,421 @@
     "nombre": 173667,
     "part": 0.3062
   },
+  "typologie": {
+    "mots_categorie": [
+      "bar",
+      "bars",
+      "beans",
+      "blend",
+      "bread",
+      "butter",
+      "cat",
+      "cats",
+      "chips",
+      "chocolate",
+      "coffee",
+      "cookie",
+      "cookies",
+      "cup",
+      "cups",
+      "dog",
+      "dogs",
+      "drink",
+      "flour",
+      "gluten",
+      "green",
+      "instant",
+      "juice",
+      "keurig",
+      "pasta",
+      "peanut",
+      "pods",
+      "roast",
+      "snack",
+      "soda",
+      "starbucks",
+      "tea",
+      "teas",
+      "treat",
+      "treats",
+      "water",
+      "wheat"
+    ],
+    "seuil_mots_categorie": 2,
+    "types_exclus": [
+      "catégorie",
+      "générique"
+    ],
+    "type_force": []
+  },
   "groupes_variantes": {
     "groupes_multiples": 877,
     "produits_concernes": 3129
   },
   "classes": {
     "négatif": {
-      "k": 10,
+      "k": 15,
       "convergence": {
-        "iterations": 184,
+        "iterations": 231,
         "converge": true
       },
       "coherence_npmi": [
         {
           "k": 5,
-          "coherence_npmi": 0.19626558274030687,
-          "iterations": 66,
+          "coherence_npmi": 0.21576407700777053,
+          "iterations": 60,
           "converge": true,
-          "duree_s": 2.1
+          "duree_s": 1.8
         },
         {
           "k": 8,
-          "coherence_npmi": 0.20273655652999878,
-          "iterations": 185,
+          "coherence_npmi": 0.21397105790674686,
+          "iterations": 77,
           "converge": true,
-          "duree_s": 4.9
+          "duree_s": 2.4
         },
         {
           "k": 10,
-          "coherence_npmi": 0.21505246087908744,
-          "iterations": 162,
+          "coherence_npmi": 0.21104065999388694,
+          "iterations": 71,
           "converge": true,
-          "duree_s": 8.2
+          "duree_s": 3.0
         },
         {
           "k": 12,
-          "coherence_npmi": 0.21393862478090106,
-          "iterations": 231,
+          "coherence_npmi": 0.2160414389024178,
+          "iterations": 128,
           "converge": true,
-          "duree_s": 9.9
+          "duree_s": 6.9
         },
         {
           "k": 15,
-          "coherence_npmi": 0.20981094191471736,
-          "iterations": 90,
+          "coherence_npmi": 0.2229870135585467,
+          "iterations": 69,
           "converge": true,
-          "duree_s": 6.8
+          "duree_s": 4.2
         }
       ],
       "topics": [
         {
           "topic": 0,
-          "etiquette": "one, get, even, tried, try",
-          "termes": "one, get, even, tried, try, time, first, bad, could, good",
-          "part_classe_pct": 13.82
+          "etiquette": "don't, bad, know, got, could",
+          "termes": "don't, bad, know, got, could, didn't, away, bought, thought, something",
+          "part_classe_pct": 7.43
         },
         {
           "topic": 1,
-          "etiquette": "taste, like, tastes, taste like, flavor",
-          "termes": "taste, like, tastes, taste like, flavor, tastes like, good, really, tasted, not taste",
-          "part_classe_pct": 14.91
+          "etiquette": "taste, taste like, good, not taste, taste good",
+          "termes": "taste, taste like, good, not taste, taste good, taste not, like, not good, doesn't, doesn't taste",
+          "part_classe_pct": 7.48
         },
         {
           "topic": 2,
           "etiquette": "coffee, cup, cups, roast, weak",
-          "termes": "coffee, cup, cups, roast, weak, pods, beans, instant, cup coffee, coffee not",
-          "part_classe_pct": 9.31
+          "termes": "coffee, cup, cups, roast, weak, pods, coffee not, instant, cup coffee, beans",
+          "part_classe_pct": 8.51
         },
         {
           "topic": 3,
           "etiquette": "tea, green, green tea, teas, bags",
-          "termes": "tea, green, green tea, teas, bags, tea bags, flavor, tea not, black, black tea",
-          "part_classe_pct": 5.85
+          "termes": "tea, green, green tea, teas, bags, tea not, tea bags, black, cup, black tea",
+          "part_classe_pct": 5.22
         },
         {
           "topic": 4,
-          "etiquette": "dog, food, dogs, treats, cat",
-          "termes": "dog, food, dogs, treats, cat, china, eat, made, cats, dog food",
-          "part_classe_pct": 11.69
+          "etiquette": "dog, treats, dogs, china, made",
+          "termes": "dog, treats, dogs, china, made, made china, treat, chicken, dog food, jerky",
+          "part_classe_pct": 6.69
         },
         {
           "topic": 5,
           "etiquette": "money, waste, waste money, don't waste, don't",
           "termes": "money, waste, waste money, don't waste, don't, save money, save, not waste, worth, not worth",
-          "part_classe_pct": 4.41
+          "part_classe_pct": 3.71
         },
         {
           "topic": 6,
-          "etiquette": "sugar, product, ingredients, free, corn",
-          "termes": "sugar, product, ingredients, free, corn, gluten, syrup, ingredient, natural, gluten free",
-          "part_classe_pct": 9.11
+          "etiquette": "sugar, product, ingredients, corn, syrup",
+          "termes": "sugar, product, ingredients, corn, syrup, natural, ingredient, corn syrup, high, oil",
+          "part_classe_pct": 7.0
         },
         {
           "topic": 7,
-          "etiquette": "product, amazon, order, ordered, received",
-          "termes": "product, amazon, order, ordered, received, box, item, arrived, date, disappointed",
-          "part_classe_pct": 16.36
+          "etiquette": "price, store, grocery, local, grocery store",
+          "termes": "price, store, grocery, local, grocery store, oz, worth, pay, shipping, local grocery",
+          "part_classe_pct": 6.89
         },
         {
           "topic": 8,
-          "etiquette": "price, buy, store, grocery, local",
-          "termes": "price, buy, store, grocery, local, grocery store, not buy, get, much, oz",
-          "part_classe_pct": 8.89
+          "etiquette": "chocolate, cookies, bars, bar, hot",
+          "termes": "chocolate, cookies, bars, bar, hot, peanut, dark, butter, dark chocolate, peanut butter",
+          "part_classe_pct": 4.61
         },
         {
           "topic": 9,
-          "etiquette": "chocolate, cookies, bars, bar, butter",
-          "termes": "chocolate, cookies, bars, bar, butter, peanut, hot, dark, peanut butter, dark chocolate",
-          "part_classe_pct": 5.66
+          "etiquette": "order, amazon, ordered, received, box",
+          "termes": "order, amazon, ordered, received, box, product, item, arrived, date, disappointed",
+          "part_classe_pct": 11.64
+        },
+        {
+          "topic": 10,
+          "etiquette": "free, gluten, gluten free, wheat, flour",
+          "termes": "free, gluten, gluten free, wheat, flour, not gluten, mix, cookies, products, sugar free",
+          "part_classe_pct": 2.4
+        },
+        {
+          "topic": 11,
+          "etiquette": "flavor, flavors, no, flavor not, no flavor",
+          "termes": "flavor, flavors, no, flavor not, no flavor, disappointed, little, love, sauce, gum",
+          "part_classe_pct": 9.08
+        },
+        {
+          "topic": 12,
+          "etiquette": "food, cat, eat, cats, cat food",
+          "termes": "food, cat, eat, cats, cat food, dog food, dry, cans, won't, foods",
+          "part_classe_pct": 6.8
+        },
+        {
+          "topic": 13,
+          "etiquette": "buy, not buy, never, never buy, buy product",
+          "termes": "buy, not buy, never, never buy, buy product, product, don't buy, won't buy, don't, won't",
+          "part_classe_pct": 6.14
+        },
+        {
+          "topic": 14,
+          "etiquette": "like, tastes, tastes like, tasted, not like",
+          "termes": "like, tastes, tastes like, tasted, not like, nothing, tasted like, water, nothing like, coconut",
+          "part_classe_pct": 6.4
         }
       ]
     },
     "neutre": {
-      "k": 8,
+      "k": 15,
       "convergence": {
-        "iterations": 136,
+        "iterations": 204,
         "converge": true
       },
       "coherence_npmi": [
         {
           "k": 5,
-          "coherence_npmi": 0.18250975459814073,
-          "iterations": 96,
+          "coherence_npmi": 0.18574900627136232,
+          "iterations": 62,
           "converge": true,
-          "duree_s": 2.0
+          "duree_s": 1.0
         },
         {
           "k": 8,
-          "coherence_npmi": 0.21833674609661102,
-          "iterations": 136,
+          "coherence_npmi": 0.21141130104660988,
+          "iterations": 95,
           "converge": true,
-          "duree_s": 3.5
+          "duree_s": 2.1
         },
         {
           "k": 10,
-          "coherence_npmi": 0.20295800939202308,
-          "iterations": 310,
+          "coherence_npmi": 0.20495063662528992,
+          "iterations": 155,
           "converge": true,
-          "duree_s": 5.8
+          "duree_s": 4.3
         },
         {
           "k": 12,
-          "coherence_npmi": 0.19579865224659443,
-          "iterations": 500,
-          "converge": false,
-          "duree_s": 10.9
+          "coherence_npmi": 0.21745296921408563,
+          "iterations": 215,
+          "converge": true,
+          "duree_s": 4.0
         },
         {
           "k": 15,
-          "coherence_npmi": 0.19968938530974642,
-          "iterations": 203,
+          "coherence_npmi": 0.22935869126408187,
+          "iterations": 204,
           "converge": true,
-          "duree_s": 5.7
+          "duree_s": 5.9
         }
       ],
       "topics": [
         {
           "topic": 0,
-          "etiquette": "use, time, get, used, don't",
-          "termes": "use, time, get, used, don't, one, first, well, make, hair",
-          "part_classe_pct": 9.92
+          "etiquette": "like, taste, don't, bad, taste like",
+          "termes": "like, taste, don't, bad, taste like, think, didn't, not bad, little, know",
+          "part_classe_pct": 3.92
         },
         {
           "topic": 1,
           "etiquette": "coffee, cup, roast, strong, cups",
-          "termes": "coffee, cup, roast, strong, cups, cup coffee, starbucks, blend, french, dark",
-          "part_classe_pct": 14.46
+          "termes": "coffee, cup, roast, strong, cups, cup coffee, starbucks, blend, french, coffee not",
+          "part_classe_pct": 13.11
         },
         {
           "topic": 2,
-          "etiquette": "sugar, drink, sweet, juice, water",
-          "termes": "sugar, drink, sweet, juice, water, calories, fruit, ingredients, natural, soda",
-          "part_classe_pct": 8.55
+          "etiquette": "drink, water, juice, energy, soda",
+          "termes": "drink, water, juice, energy, soda, drinks, fruit, sweet, sugar, bottle",
+          "part_classe_pct": 5.7
         },
         {
           "topic": 3,
           "etiquette": "tea, green, green tea, teas, bags",
-          "termes": "tea, green, green tea, teas, bags, tea not, flavor, tea bags, strong, black",
-          "part_classe_pct": 7.2
+          "termes": "tea, green, green tea, teas, bags, tea not, tea bags, black, black tea, cup",
+          "part_classe_pct": 6.57
         },
         {
           "topic": 4,
-          "etiquette": "product, price, box, good, amazon",
-          "termes": "product, price, box, good, amazon, order, ordered, store, shipping, received",
-          "part_classe_pct": 16.99
+          "etiquette": "product, box, amazon, price, order",
+          "termes": "product, box, amazon, price, order, ordered, store, received, shipping, cans",
+          "part_classe_pct": 12.85
         },
         {
           "topic": 5,
-          "etiquette": "chocolate, cookies, bar, bars, peanut",
-          "termes": "chocolate, cookies, bar, bars, peanut, cookie, butter, peanut butter, dark chocolate, dark",
-          "part_classe_pct": 7.13
+          "etiquette": "cookies, cookie, chips, soft, chewy",
+          "termes": "cookies, cookie, chips, soft, chewy, ginger, gooey, ahoy, texture, chips ahoy",
+          "part_classe_pct": 2.94
         },
         {
           "topic": 6,
-          "etiquette": "taste, like, flavor, good, really",
-          "termes": "taste, like, flavor, good, really, ok, much, would, little, bad",
-          "part_classe_pct": 24.65
+          "etiquette": "sauce, hot, spicy, noodles, cheese",
+          "termes": "sauce, hot, spicy, noodles, cheese, soup, chicken, hot sauce, pasta, add",
+          "part_classe_pct": 5.34
         },
         {
           "topic": 7,
+          "etiquette": "good, not good, good not, taste good, pretty",
+          "termes": "good, not good, good not, taste good, pretty, pretty good, price, tastes good, quality, good product",
+          "part_classe_pct": 6.34
+        },
+        {
+          "topic": 8,
+          "etiquette": "sugar, cereal, bars, snack, sweet",
+          "termes": "sugar, cereal, bars, snack, sweet, bar, calories, free, ingredients, fat",
+          "part_classe_pct": 7.56
+        },
+        {
+          "topic": 9,
+          "etiquette": "flavor, flavors, flavor not, little, gum",
+          "termes": "flavor, flavors, flavor not, little, gum, strong, vanilla, bit, nice, love",
+          "part_classe_pct": 8.35
+        },
+        {
+          "topic": 10,
           "etiquette": "dog, food, dogs, treats, cat",
-          "termes": "dog, food, dogs, treats, cat, eat, treat, dog food, cats, loves",
-          "part_classe_pct": 11.11
+          "termes": "dog, food, dogs, treats, cat, eat, treat, cats, dog food, loves",
+          "part_classe_pct": 11.01
+        },
+        {
+          "topic": 11,
+          "etiquette": "chocolate, dark, dark chocolate, bar, cocoa",
+          "termes": "chocolate, dark, dark chocolate, bar, cocoa, milk, hot chocolate, bars, hot, chocolate flavor",
+          "part_classe_pct": 3.43
+        },
+        {
+          "topic": 12,
+          "etiquette": "butter, peanut, peanut butter, peanuts, oreo",
+          "termes": "butter, peanut, peanut butter, peanuts, oreo, oil, pb, butter flavor, chocolate peanut, jar",
+          "part_classe_pct": 1.91
+        },
+        {
+          "topic": 13,
+          "etiquette": "ok, great, not great, ok not, buy",
+          "termes": "ok, great, not great, ok not, buy, better, price, taste ok, nothing, taste great",
+          "part_classe_pct": 5.79
+        },
+        {
+          "topic": 14,
+          "etiquette": "hair, use, shampoo, conditioner, product",
+          "termes": "hair, use, shampoo, conditioner, product, used, oil, scalp, using, clear",
+          "part_classe_pct": 5.18
         }
       ]
     },
     "positif": {
       "k": 8,
       "convergence": {
-        "iterations": 473,
+        "iterations": 181,
         "converge": true
       },
       "coherence_npmi": [
         {
           "k": 5,
-          "coherence_npmi": 0.1971251294016838,
-          "iterations": 49,
+          "coherence_npmi": 0.19778484255075454,
+          "iterations": 46,
           "converge": true,
-          "duree_s": 1.5
+          "duree_s": 1.4
         },
         {
           "k": 8,
-          "coherence_npmi": 0.20476578269153833,
-          "iterations": 189,
+          "coherence_npmi": 0.21711306925863028,
+          "iterations": 141,
           "converge": true,
-          "duree_s": 4.8
+          "duree_s": 3.6
         },
         {
           "k": 10,
-          "coherence_npmi": 0.20274844451910917,
-          "iterations": 410,
+          "coherence_npmi": 0.19107579242903738,
+          "iterations": 223,
           "converge": true,
-          "duree_s": 15.4
+          "duree_s": 9.2
         },
         {
           "k": 12,
-          "coherence_npmi": 0.1926791889584382,
-          "iterations": 231,
+          "coherence_npmi": 0.18936515295607495,
+          "iterations": 212,
           "converge": true,
-          "duree_s": 9.9
+          "duree_s": 8.7
         },
         {
           "k": 15,
-          "coherence_npmi": 0.18793401471511637,
-          "iterations": 162,
+          "coherence_npmi": 0.18473041532354223,
+          "iterations": 220,
           "converge": true,
-          "duree_s": 10.6
+          "duree_s": 11.9
         }
       ],
       "topics": [
         {
           "topic": 0,
-          "etiquette": "like, good, taste, chocolate, not",
-          "termes": "like, good, taste, chocolate, not, sweet, really, snack, sugar, flavor",
-          "part_classe_pct": 16.07
+          "etiquette": "like, good, taste, not, chocolate",
+          "termes": "like, good, taste, not, chocolate, sweet, snack, sugar, flavor, love",
+          "part_classe_pct": 17.39
         },
         {
           "topic": 1,
-          "etiquette": "tea, green, green tea, teas, drink",
-          "termes": "tea, green, green tea, teas, drink, iced, flavor, bags, iced tea, black",
-          "part_classe_pct": 8.02
+          "etiquette": "coffee, cup, strong, cup coffee, flavor",
+          "termes": "coffee, cup, strong, cup coffee, flavor, roast, cups, bold, smooth, keurig",
+          "part_classe_pct": 11.07
         },
         {
           "topic": 2,
-          "etiquette": "coffee, cup, strong, cup coffee, roast",
-          "termes": "coffee, cup, strong, cup coffee, roast, flavor, cups, bold, smooth, keurig",
-          "part_classe_pct": 11.22
+          "etiquette": "tea, green, green tea, teas, drink",
+          "termes": "tea, green, green tea, teas, drink, iced, flavor, bags, iced tea, black",
+          "part_classe_pct": 8.61
         },
         {
           "topic": 3,
           "etiquette": "amazon, find, store, price, stores",
-          "termes": "amazon, find, store, price, stores, local, grocery, buy, grocery store, found",
-          "part_classe_pct": 11.67
+          "termes": "amazon, find, store, price, stores, local, grocery, buy, order, found",
+          "part_classe_pct": 12.87
         },
         {
           "topic": 4,
           "etiquette": "food, dog, dogs, loves, treats",
-          "termes": "food, dog, dogs, loves, treats, cat, cats, dog food, eat, love",
-          "part_classe_pct": 14.5
+          "termes": "food, dog, dogs, loves, treats, cat, cats, dog food, eat, treat",
+          "part_classe_pct": 14.99
         },
         {
           "topic": 5,
-          "etiquette": "great, product, great product, recommend, price",
-          "termes": "great, product, great product, recommend, price, highly, highly recommend, great price, would, arrived",
-          "part_classe_pct": 13.32
+          "etiquette": "great, product, great product, price, recommend",
+          "termes": "great, product, great product, price, recommend, highly, highly recommend, great price, love, product great",
+          "part_classe_pct": 13.72
         },
         {
           "topic": 6,
-          "etiquette": "free, gluten, gluten free, bread, best",
-          "termes": "free, gluten, gluten free, bread, best, mix, wheat, cookies, flour, pasta",
-          "part_classe_pct": 3.61
+          "etiquette": "free, gluten, gluten free, bread, mix",
+          "termes": "free, gluten, gluten free, bread, mix, best, wheat, cookies, flour, pasta",
+          "part_classe_pct": 3.62
         },
         {
           "topic": 7,
-          "etiquette": "use, make, water, one, add",
-          "termes": "use, make, water, one, add, sauce, used, time, not, little",
-          "part_classe_pct": 21.59
+          "etiquette": "use, water, sauce, add, oil",
+          "termes": "use, water, sauce, add, oil, used, hot, little, mix, flavor",
+          "part_classe_pct": 17.73
         }
       ]
     }
