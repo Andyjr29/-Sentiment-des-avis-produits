@@ -1,0 +1,124 @@
+date,source,categorie,sentiment_predit,topic,topic_etiquette,type_topic,nb_posts
+2026-12-05,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,4
+2026-12-05,lemmy,animaux,négatif,4,"dog, treats, dogs, china, made",catégorie,1
+2026-12-05,lemmy,animaux,négatif,12,"food, cat, eat, cats, cat food",catégorie,1
+2026-12-05,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,4
+2026-12-05,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,7
+2026-12-05,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,5
+2026-12-05,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,3
+2026-12-05,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-05,lemmy,chocolat et barres,positif,0,"like, good, taste, not, chocolate",aspect,1
+2026-12-05,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,1
+2026-12-06,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,3
+2026-12-06,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,3
+2026-12-06,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,2
+2026-12-06,lemmy,boissons,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,1
+2026-12-06,lemmy,boissons,positif,3,"amazon, find, store, price, stores",aspect,1
+2026-12-06,lemmy,boissons,positif,4,"food, dog, dogs, loves, treats",catégorie,1
+2026-12-06,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-06,lemmy,café,négatif,2,"coffee, cup, cups, roast, weak",catégorie,1
+2026-12-06,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,7
+2026-12-06,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,4
+2026-12-06,lemmy,chocolat et barres,positif,0,"like, good, taste, not, chocolate",aspect,1
+2026-12-06,lemmy,chocolat et barres,positif,4,"food, dog, dogs, loves, treats",catégorie,1
+2026-12-06,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-07,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,2
+2026-12-07,lemmy,animaux,négatif,6,"sugar, product, ingredients, corn, syrup",aspect,1
+2026-12-07,lemmy,animaux,positif,3,"amazon, find, store, price, stores",aspect,1
+2026-12-07,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,3
+2026-12-07,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,5
+2026-12-07,lemmy,boissons,négatif,1,"taste, taste like, good, not taste, taste good",aspect,1
+2026-12-07,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,1
+2026-12-07,lemmy,café,négatif,2,"coffee, cup, cups, roast, weak",catégorie,2
+2026-12-07,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,3
+2026-12-07,lemmy,café,positif,3,"amazon, find, store, price, stores",aspect,1
+2026-12-07,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,4
+2026-12-07,lemmy,chocolat et barres,positif,2,"tea, green, green tea, teas, drink",catégorie,1
+2026-12-07,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,4
+2026-12-07,lemmy,sans gluten,positif,7,"use, water, sauce, add, oil",aspect,1
+2026-12-08,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,1
+2026-12-08,lemmy,animaux,négatif,12,"food, cat, eat, cats, cat food",catégorie,2
+2026-12-08,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,5
+2026-12-08,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,8
+2026-12-08,lemmy,boissons,négatif,12,"food, cat, eat, cats, cat food",catégorie,1
+2026-12-08,lemmy,boissons,positif,0,"like, good, taste, not, chocolate",aspect,1
+2026-12-08,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-08,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,3
+2026-12-08,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,2
+2026-12-08,lemmy,chocolat et barres,positif,0,"like, good, taste, not, chocolate",aspect,1
+2026-12-08,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,4
+2026-12-09,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,2
+2026-12-09,lemmy,animaux,négatif,7,"price, store, grocery, local, grocery store",aspect,1
+2026-12-09,lemmy,animaux,positif,3,"amazon, find, store, price, stores",aspect,1
+2026-12-09,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,3
+2026-12-09,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,7
+2026-12-09,lemmy,boissons,négatif,0,"don't, bad, know, got, could",aspect,1
+2026-12-09,lemmy,boissons,positif,0,"like, good, taste, not, chocolate",aspect,1
+2026-12-09,lemmy,boissons,positif,4,"food, dog, dogs, loves, treats",catégorie,1
+2026-12-09,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-09,lemmy,café,négatif,0,"don't, bad, know, got, could",aspect,1
+2026-12-09,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,1
+2026-12-09,lemmy,café,positif,2,"tea, green, green tea, teas, drink",catégorie,1
+2026-12-09,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,2
+2026-12-09,lemmy,chocolat et barres,positif,0,"like, good, taste, not, chocolate",aspect,2
+2026-12-09,lemmy,chocolat et barres,positif,4,"food, dog, dogs, loves, treats",catégorie,1
+2026-12-09,lemmy,chocolat et barres,positif,6,"free, gluten, gluten free, bread, mix",catégorie,1
+2026-12-09,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-10,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,3
+2026-12-10,lemmy,animaux,négatif,7,"price, store, grocery, local, grocery store",aspect,1
+2026-12-10,lemmy,animaux,négatif,9,"order, amazon, ordered, received, box",aspect,1
+2026-12-10,lemmy,animaux,négatif,12,"food, cat, eat, cats, cat food",catégorie,1
+2026-12-10,lemmy,animaux,positif,3,"amazon, find, store, price, stores",aspect,1
+2026-12-10,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,4
+2026-12-10,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,2
+2026-12-10,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,5
+2026-12-10,lemmy,café,négatif,0,"don't, bad, know, got, could",aspect,1
+2026-12-10,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,3
+2026-12-10,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,3
+2026-12-10,lemmy,chocolat et barres,négatif,0,"don't, bad, know, got, could",aspect,1
+2026-12-10,lemmy,chocolat et barres,positif,0,"like, good, taste, not, chocolate",aspect,1
+2026-12-10,lemmy,chocolat et barres,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,1
+2026-12-10,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,1
+2026-12-10,lemmy,snacks,négatif,8,"chocolate, cookies, bars, bar, hot",catégorie,1
+2026-12-10,lemmy,thé,neutre,0,"like, taste, don't, bad, taste like",aspect,1
+2026-12-10,lemmy,thé,neutre,4,"product, box, amazon, price, order",aspect,1
+2026-12-10,lemmy,thé,négatif,0,"don't, bad, know, got, could",aspect,15
+2026-12-10,lemmy,thé,négatif,3,"tea, green, green tea, teas, bags",catégorie,1
+2026-12-10,lemmy,thé,négatif,4,"dog, treats, dogs, china, made",catégorie,3
+2026-12-10,lemmy,thé,négatif,6,"sugar, product, ingredients, corn, syrup",aspect,1
+2026-12-10,lemmy,thé,négatif,9,"order, amazon, ordered, received, box",aspect,4
+2026-12-10,lemmy,thé,négatif,10,"free, gluten, gluten free, wheat, flour",catégorie,2
+2026-12-10,lemmy,thé,positif,0,"like, good, taste, not, chocolate",aspect,2
+2026-12-10,lemmy,thé,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,2
+2026-12-10,lemmy,thé,positif,2,"tea, green, green tea, teas, drink",catégorie,2
+2026-12-10,lemmy,thé,positif,3,"amazon, find, store, price, stores",aspect,8
+2026-12-10,lemmy,thé,positif,4,"food, dog, dogs, loves, treats",catégorie,11
+2026-12-10,lemmy,thé,positif,5,"great, product, great product, price, recommend",aspect,3
+2026-12-10,lemmy,thé,positif,6,"free, gluten, gluten free, bread, mix",catégorie,2
+2026-12-10,lemmy,thé,positif,7,"use, water, sauce, add, oil",aspect,103
+2026-12-11,lemmy,animaux,négatif,0,"don't, bad, know, got, could",aspect,7
+2026-12-11,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,3
+2026-12-11,lemmy,animaux,positif,6,"free, gluten, gluten free, bread, mix",catégorie,1
+2026-12-11,lemmy,animaux,positif,7,"use, water, sauce, add, oil",aspect,10
+2026-12-11,lemmy,boissons,positif,7,"use, water, sauce, add, oil",aspect,6
+2026-12-11,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,3
+2026-12-11,lemmy,café,positif,6,"free, gluten, gluten free, bread, mix",catégorie,1
+2026-12-11,lemmy,café,positif,7,"use, water, sauce, add, oil",aspect,1
+2026-12-11,lemmy,chocolat et barres,positif,5,"great, product, great product, price, recommend",aspect,1
+2026-12-11,lemmy,chocolat et barres,positif,7,"use, water, sauce, add, oil",aspect,1
+2026-12-11,lemmy,sans gluten,positif,6,"free, gluten, gluten free, bread, mix",catégorie,1
+2026-12-11,lemmy,thé,neutre,14,"hair, use, shampoo, conditioner, product",aspect,1
+2026-12-11,lemmy,thé,négatif,0,"don't, bad, know, got, could",aspect,27
+2026-12-11,lemmy,thé,négatif,4,"dog, treats, dogs, china, made",catégorie,1
+2026-12-11,lemmy,thé,négatif,5,"money, waste, waste money, don't waste, don't",aspect,2
+2026-12-11,lemmy,thé,négatif,6,"sugar, product, ingredients, corn, syrup",aspect,1
+2026-12-11,lemmy,thé,négatif,9,"order, amazon, ordered, received, box",aspect,2
+2026-12-11,lemmy,thé,négatif,12,"food, cat, eat, cats, cat food",catégorie,1
+2026-12-11,lemmy,thé,positif,0,"like, good, taste, not, chocolate",aspect,4
+2026-12-11,lemmy,thé,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,2
+2026-12-11,lemmy,thé,positif,2,"tea, green, green tea, teas, drink",catégorie,4
+2026-12-11,lemmy,thé,positif,3,"amazon, find, store, price, stores",aspect,21
+2026-12-11,lemmy,thé,positif,4,"food, dog, dogs, loves, treats",catégorie,16
+2026-12-11,lemmy,thé,positif,5,"great, product, great product, price, recommend",aspect,7
+2026-12-11,lemmy,thé,positif,6,"free, gluten, gluten free, bread, mix",catégorie,8
+2026-12-11,lemmy,thé,positif,7,"use, water, sauce, add, oil",aspect,119

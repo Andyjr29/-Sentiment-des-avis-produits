@@ -1,0 +1,26 @@
+{
+  "derniere_mise_a_jour_utc": "2026-12-12T15:50:00Z",
+  "sources_utilisees": [
+    "lemmy"
+  ],
+  "jours_collectes": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+  ],
+  "publications_analysees": 597,
+  "categories": [
+    "café",
+    "thé",
+    "animaux",
+    "chocolat et barres",
+    "snacks",
+    "sans gluten",
+    "boissons"
+  ],
+  "modele_sentiment": "roberta-base fine-tuné (notebook 05)"
+}
