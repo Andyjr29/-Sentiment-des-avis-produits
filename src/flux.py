@@ -14,14 +14,15 @@ CLES_TOPICS = ["date", "source", "categorie", "sentiment_predit", "topic", "topi
 
 
 def preparer_publications(publications, mots_a_retirer, longueur_min_mots=5):
-    """Nettoie les textes, écarte les publications trop courtes et les doublons, normalise pour les topics."""
+    """Nettoie les textes, écarte les publications trop courtes et les doublons (par jour), normalise pour les topics."""
     df = publications.copy()
     df["texte_nettoye"] = pp.nettoyer_texte(df["texte"])
     df = df[df["texte_nettoye"].str.split().str.len() >= longueur_min_mots]
-    df = df.drop_duplicates(subset=["categorie", "texte_nettoye"])
-    df["texte_tfidf"] = pp.normaliser_tfidf(df["texte_nettoye"], mots_a_retirer)
     dates = pd.to_datetime(df["date_utc"], utc=True, errors="coerce")
     df = df.assign(date=dates.dt.strftime("%Y-%m-%d")).dropna(subset=["date"])
+    # Doublons écartés au sein d'un même jour : le résultat ne dépend pas du nombre de jours traités ensemble
+    df = df.drop_duplicates(subset=["date", "categorie", "texte_nettoye"])
+    df["texte_tfidf"] = pp.normaliser_tfidf(df["texte_nettoye"], mots_a_retirer)
     return df.drop(columns=["texte"]).reset_index(drop=True)
 
 

@@ -1,0 +1,18 @@
+{
+  "sources": ["bluesky", "lemmy"],
+  "instance_lemmy": "lemmy.world",
+  "langue": "en",
+  "maximum_par_requete": 300,
+  "longueur_min_mots": 5,
+  "max_length": 256,
+  "taille_lot_inference": 32,
+  "requetes_par_categorie": {
+    "café": ["coffee"],
+    "thé": ["tea"],
+    "animaux": ["dog food", "cat food"],
+    "chocolat et barres": ["chocolate", "protein bar"],
+    "snacks": ["potato chips"],
+    "sans gluten": ["gluten free"],
+    "boissons": ["soda", "juice"]
+  }
+}

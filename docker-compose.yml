@@ -1,0 +1,11 @@
+# Lancement local du dashboard : docker compose up --build
+# Le dossier reports/ est monté en lecture seule : une mise à jour (git pull) est visible sans reconstruire l'image.
+services:
+  dashboard:
+    build: .
+    image: sentiment-avis-produits:local
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./reports:/app/reports:ro
+    restart: unless-stopped

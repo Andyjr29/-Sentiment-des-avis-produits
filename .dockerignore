@@ -1,0 +1,11 @@
+.git
+.github
+data/
+models/
+notebooks/
+tests/
+src/
+config/
+reports/figures/
+**/__pycache__/
+*.pyc

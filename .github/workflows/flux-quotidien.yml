@@ -1,0 +1,102 @@
+name: Flux quotidien
+
+on:
+  schedule:
+    - cron: "30 2 * * *"        # tous les jours à 02:30 UTC (traite la veille)
+  workflow_dispatch:
+    inputs:
+      jours:
+        description: "Nombre de jours complets à collecter"
+        default: "1"
+
+permissions:
+  contents: write
+  packages: write
+
+concurrency:
+  group: flux-quotidien
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: config/python_version.txt
+          cache: pip
+          cache-dependency-path: requirements-pipeline.txt
+
+      - name: Installer les dépendances
+        run: |
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-pipeline.txt
+          python -c "import nltk; nltk.download('stopwords', quiet=True)"
+
+      - name: Restaurer le modèle depuis le cache
+        id: cache-modele
+        uses: actions/cache@v4
+        with:
+          path: models/transformers_ternaire
+          key: modele-${{ hashFiles('config/modele.json') }}
+
+      - name: Télécharger le modèle depuis la release GitHub
+        if: steps.cache-modele.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(python -c "import json; print(json.load(open('config/modele.json'))['tag'])")
+          ASSET=$(python -c "import json; print(json.load(open('config/modele.json'))['asset'])")
+          SHA=$(python -c "import json; print(json.load(open('config/modele.json'))['sha256'])")
+          gh release download "$TAG" --pattern "$ASSET" --dir /tmp
+          echo "$SHA  /tmp/$ASSET" | sha256sum -c -
+          mkdir -p models
+          tar -xzf "/tmp/$ASSET" -C models
+
+      - name: Exécuter le pipeline du flux
+        env:
+          JOURS: ${{ github.event.inputs.jours || '1' }}
+        run: python -m src.pipeline_flux --jours "$JOURS"
+
+      - name: Enregistrer les résultats dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          if git diff --cached --quiet; then
+            echo "Aucune modification à enregistrer."
+          else
+            git commit -m "Flux quotidien : mise à jour automatique des agrégats"
+            git push
+          fi
+
+  image:
+    runs-on: ubuntu-latest
+    needs: collecte
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Déterminer le nom de l'image
+        run: |
+          echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/sentiment-avis-produits" >> "$GITHUB_ENV"
+          echo "DATE=$(date -u +%Y%m%d)" >> "$GITHUB_ENV"
+
+      - uses: docker/setup-buildx-action@v3
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: |
+            ${{ env.IMAGE }}:latest
+            ${{ env.IMAGE }}:${{ env.DATE }}

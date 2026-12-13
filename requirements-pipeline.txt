@@ -1,0 +1,8 @@
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.6.0
+requests==2.34.2
+nltk==3.10.4
+transformers==5.24.1
+torch   # version CPU la plus récente (index PyTorch fourni par le workflow)
