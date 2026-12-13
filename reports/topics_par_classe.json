@@ -83,7 +83,33 @@
       "catégorie",
       "générique"
     ],
-    "type_force": []
+    "type_force": [
+      {
+        "classe": "positif",
+        "topic": 7,
+        "type": "catégorie"
+      },
+      {
+        "classe": "positif",
+        "topic": 0,
+        "type": "générique"
+      },
+      {
+        "classe": "neutre",
+        "topic": 6,
+        "type": "catégorie"
+      },
+      {
+        "classe": "neutre",
+        "topic": 14,
+        "type": "catégorie"
+      },
+      {
+        "classe": "négatif",
+        "topic": 0,
+        "type": "générique"
+      }
+    ]
   },
   "groupes_variantes": {
     "groupes_multiples": 877,
@@ -109,7 +135,7 @@
           "coherence_npmi": 0.21397105790674686,
           "iterations": 77,
           "converge": true,
-          "duree_s": 2.4
+          "duree_s": 2.3
         },
         {
           "k": 10,
@@ -123,14 +149,14 @@
           "coherence_npmi": 0.2160414389024178,
           "iterations": 128,
           "converge": true,
-          "duree_s": 6.9
+          "duree_s": 6.7
         },
         {
           "k": 15,
           "coherence_npmi": 0.2229870135585467,
           "iterations": 69,
           "converge": true,
-          "duree_s": 4.2
+          "duree_s": 4.3
         }
       ],
       "topics": [
@@ -238,35 +264,35 @@
           "coherence_npmi": 0.18574900627136232,
           "iterations": 62,
           "converge": true,
-          "duree_s": 1.0
+          "duree_s": 0.9
         },
         {
           "k": 8,
           "coherence_npmi": 0.21141130104660988,
           "iterations": 95,
           "converge": true,
-          "duree_s": 2.1
+          "duree_s": 2.5
         },
         {
           "k": 10,
           "coherence_npmi": 0.20495063662528992,
           "iterations": 155,
           "converge": true,
-          "duree_s": 4.3
+          "duree_s": 3.9
         },
         {
           "k": 12,
           "coherence_npmi": 0.21745296921408563,
           "iterations": 215,
           "converge": true,
-          "duree_s": 4.0
+          "duree_s": 3.9
         },
         {
           "k": 15,
           "coherence_npmi": 0.22935869126408187,
           "iterations": 204,
           "converge": true,
-          "duree_s": 5.9
+          "duree_s": 6.2
         }
       ],
       "topics": [
@@ -388,21 +414,21 @@
           "coherence_npmi": 0.19107579242903738,
           "iterations": 223,
           "converge": true,
-          "duree_s": 9.2
+          "duree_s": 9.4
         },
         {
           "k": 12,
           "coherence_npmi": 0.18936515295607495,
           "iterations": 212,
           "converge": true,
-          "duree_s": 8.7
+          "duree_s": 8.3
         },
         {
           "k": 15,
           "coherence_npmi": 0.18473041532354223,
           "iterations": 220,
           "converge": true,
-          "duree_s": 11.9
+          "duree_s": 12.1
         }
       ],
       "topics": [

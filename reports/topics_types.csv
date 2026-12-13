@@ -3,7 +3,7 @@ négatif,9,"order, amazon, ordered, received, box",11.64,aspect,0,2.39
 négatif,11,"flavor, flavors, no, flavor not, no flavor",9.08,aspect,0,1.86
 négatif,2,"coffee, cup, cups, roast, weak",8.51,catégorie,4,5.3
 négatif,1,"taste, taste like, good, not taste, taste good",7.48,aspect,0,1.53
-négatif,0,"don't, bad, know, got, could",7.43,aspect,0,2.27
+négatif,0,"don't, bad, know, got, could",7.43,générique,0,2.27
 négatif,6,"sugar, product, ingredients, corn, syrup",7.0,aspect,0,2.26
 négatif,7,"price, store, grocery, local, grocery store",6.89,aspect,0,1.82
 négatif,12,"food, cat, eat, cats, cat food",6.8,catégorie,3,4.15
@@ -23,14 +23,14 @@ neutre,3,"tea, green, green tea, teas, bags",6.57,catégorie,4,5.4
 neutre,7,"good, not good, good not, taste good, pretty",6.34,aspect,0,1.63
 neutre,13,"ok, great, not great, ok not, buy",5.79,aspect,0,1.45
 neutre,2,"drink, water, juice, energy, soda",5.7,catégorie,4,5.07
-neutre,6,"sauce, hot, spicy, noodles, cheese",5.34,aspect,0,5.02
-neutre,14,"hair, use, shampoo, conditioner, product",5.18,aspect,0,4.71
+neutre,6,"sauce, hot, spicy, noodles, cheese",5.34,catégorie,0,5.02
+neutre,14,"hair, use, shampoo, conditioner, product",5.18,catégorie,0,4.71
 neutre,0,"like, taste, don't, bad, taste like",3.92,aspect,0,1.58
 neutre,11,"chocolate, dark, dark chocolate, bar, cocoa",3.43,catégorie,3,3.9
 neutre,5,"cookies, cookie, chips, soft, chewy",2.94,catégorie,3,5.37
 neutre,12,"butter, peanut, peanut butter, peanuts, oreo",1.91,catégorie,3,4.13
-positif,7,"use, water, sauce, add, oil",17.73,aspect,1,9.42
-positif,0,"like, good, taste, not, chocolate",17.39,aspect,1,9.47
+positif,7,"use, water, sauce, add, oil",17.73,catégorie,1,9.42
+positif,0,"like, good, taste, not, chocolate",17.39,générique,1,9.47
 positif,4,"food, dog, dogs, loves, treats",14.99,catégorie,3,16.5
 positif,5,"great, product, great product, price, recommend",13.72,aspect,0,2.67
 positif,3,"amazon, find, store, price, stores",12.87,aspect,0,4.13
