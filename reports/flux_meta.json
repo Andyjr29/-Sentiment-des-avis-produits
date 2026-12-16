@@ -1,12 +1,12 @@
 {
-  "derniere_mise_a_jour_utc": "2026-12-15T21:59:13Z",
+  "derniere_mise_a_jour_utc": "2026-12-16T13:40:42Z",
   "sources_utilisees": [
     "lemmy"
   ],
   "jours_collectes": [
-    "2026-12-14"
+    "2026-12-15"
   ],
-  "publications_analysees": 225,
+  "publications_analysees": 220,
   "categories": [
     "café",
     "thé",
