@@ -359,3 +359,25 @@ date,source,categorie,sentiment_predit,topic,topic_etiquette,type_topic,nb_posts
 2026-12-19,lemmy,thé,positif,5,"great, product, great product, price, recommend",aspect,1
 2026-12-19,lemmy,thé,positif,6,"free, gluten, gluten free, bread, mix",catégorie,6
 2026-12-19,lemmy,thé,positif,7,"use, water, sauce, add, oil",catégorie,125
+2026-12-20,lemmy,animaux,positif,2,"tea, green, green tea, teas, drink",catégorie,1
+2026-12-20,lemmy,animaux,positif,4,"food, dog, dogs, loves, treats",catégorie,2
+2026-12-20,lemmy,animaux,positif,7,"use, water, sauce, add, oil",catégorie,6
+2026-12-20,lemmy,boissons,positif,7,"use, water, sauce, add, oil",catégorie,3
+2026-12-20,lemmy,café,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,4
+2026-12-20,lemmy,café,positif,4,"food, dog, dogs, loves, treats",catégorie,1
+2026-12-20,lemmy,café,positif,7,"use, water, sauce, add, oil",catégorie,4
+2026-12-20,lemmy,snacks,positif,4,"food, dog, dogs, loves, treats",catégorie,1
+2026-12-20,lemmy,thé,neutre,4,"product, box, amazon, price, order",aspect,2
+2026-12-20,lemmy,thé,neutre,14,"hair, use, shampoo, conditioner, product",catégorie,1
+2026-12-20,lemmy,thé,négatif,0,"don't, bad, know, got, could",générique,10
+2026-12-20,lemmy,thé,négatif,9,"order, amazon, ordered, received, box",aspect,2
+2026-12-20,lemmy,thé,négatif,10,"free, gluten, gluten free, wheat, flour",catégorie,1
+2026-12-20,lemmy,thé,négatif,13,"buy, not buy, never, never buy, buy product",aspect,1
+2026-12-20,lemmy,thé,négatif,14,"like, tastes, tastes like, tasted, not like",aspect,2
+2026-12-20,lemmy,thé,positif,1,"coffee, cup, strong, cup coffee, flavor",catégorie,2
+2026-12-20,lemmy,thé,positif,2,"tea, green, green tea, teas, drink",catégorie,6
+2026-12-20,lemmy,thé,positif,3,"amazon, find, store, price, stores",aspect,11
+2026-12-20,lemmy,thé,positif,4,"food, dog, dogs, loves, treats",catégorie,7
+2026-12-20,lemmy,thé,positif,5,"great, product, great product, price, recommend",aspect,1
+2026-12-20,lemmy,thé,positif,6,"free, gluten, gluten free, bread, mix",catégorie,3
+2026-12-20,lemmy,thé,positif,7,"use, water, sauce, add, oil",catégorie,141
