@@ -1,21 +1,21 @@
 source,categorie,requete,nb_publications,statut,detail,jour
-bluesky,café,coffee,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,thé,tea,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,animaux,dog food,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,animaux,cat food,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,chocolat et barres,chocolate,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,chocolat et barres,protein bar,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,snacks,potato chips,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,sans gluten,gluten free,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,boissons,soda,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-bluesky,boissons,juice,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-24
-lemmy,café,coffee,14,ok,,2026-12-24
-lemmy,thé,tea,184,ok,,2026-12-24
-lemmy,animaux,dog food,0,ok,,2026-12-24
-lemmy,animaux,cat food,8,ok,,2026-12-24
-lemmy,chocolat et barres,chocolate,0,ok,,2026-12-24
-lemmy,chocolat et barres,protein bar,1,ok,,2026-12-24
-lemmy,snacks,potato chips,1,ok,,2026-12-24
-lemmy,sans gluten,gluten free,0,ok,,2026-12-24
-lemmy,boissons,soda,1,ok,,2026-12-24
-lemmy,boissons,juice,9,ok,,2026-12-24
+bluesky,café,coffee,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,thé,tea,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,animaux,dog food,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,animaux,cat food,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,chocolat et barres,chocolate,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,chocolat et barres,protein bar,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,snacks,potato chips,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,sans gluten,gluten free,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,boissons,soda,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+bluesky,boissons,juice,0,accès refusé,HTTP 403 sur https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts,2026-12-25
+lemmy,café,coffee,10,ok,,2026-12-25
+lemmy,thé,tea,129,ok,,2026-12-25
+lemmy,animaux,dog food,1,ok,,2026-12-25
+lemmy,animaux,cat food,9,ok,,2026-12-25
+lemmy,chocolat et barres,chocolate,7,ok,,2026-12-25
+lemmy,chocolat et barres,protein bar,0,ok,,2026-12-25
+lemmy,snacks,potato chips,0,ok,,2026-12-25
+lemmy,sans gluten,gluten free,0,ok,,2026-12-25
+lemmy,boissons,soda,1,ok,,2026-12-25
+lemmy,boissons,juice,3,ok,,2026-12-25
